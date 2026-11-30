@@ -1,5 +1,5 @@
 {% set name = "EMD-signal" %}
-{% set version = "1.10.14" %}
+{% set version = "1.10.16" %}
 
 package:
   name: emd-signal
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/emd_signal-{{ version }}.tar.gz
-  sha256: 0cb6a3cd0d92f023ccb08a0846e246e1e31030eec4ce36610d9f19c424058124
+  sha256: db9fe17668788c8b92715570293e4c82a0ec8463899a534504edc1ddc6e94eb5
 
 build:
   noarch: python
